@@ -19,16 +19,16 @@ require (
 	google.golang.org/api v0.269.0
 	istio.io/api v0.0.0-20231206023236-e7cadb36da57
 	istio.io/client-go v1.18.7
-	k8s.io/api v0.36.6
-	k8s.io/apimachinery v0.36.6
-	k8s.io/client-go v0.36.6
-	k8s.io/code-generator v0.36.6
-	knative.dev/caching v0.0.0-20261127130907-3d1432ca9cf2
-	knative.dev/eventing v0.51.1-0.20261127143708-70387156b345
+	k8s.io/api v0.36.7
+	k8s.io/apimachinery v0.36.7
+	k8s.io/client-go v0.36.7
+	k8s.io/code-generator v0.36.7
+	knative.dev/caching v0.0.0-20261130011014-415c3cf38356
+	knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
-	knative.dev/pkg v0.0.0-20261128164606-138f16908f04
-	knative.dev/reconciler-test v0.0.0-20261127133312-7945b96ca3aa
-	knative.dev/serving v0.51.1-0.20261129192312-765a8351b65d
+	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
+	knative.dev/reconciler-test v0.0.0-20261130013414-d8d020a25128
+	knative.dev/serving v0.51.1-0.20261130164312-60dc332894e5
 	sigs.k8s.io/cluster-inventory-api v0.2.0
 	sigs.k8s.io/controller-tools v0.20.1
 	sigs.k8s.io/yaml v1.6.0
@@ -207,13 +207,13 @@ require (
 	gopkg.in/op/go-logging.v1 v1.0.0-20160211212156-b2cb9fa56473 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-	k8s.io/apiextensions-apiserver v0.36.6 // indirect
-	k8s.io/apiserver v0.36.6 // indirect
+	k8s.io/apiextensions-apiserver v0.36.7 // indirect
+	k8s.io/apiserver v0.36.7 // indirect
 	k8s.io/gengo/v2 v2.0.0-20250922181213-ec3ebc5fd46b // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260319004828-5883c5ee87b9 // indirect
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2 // indirect
-	knative.dev/networking v0.0.0-20261127011406-ea3541a92400 // indirect
+	knative.dev/networking v0.0.0-20261127131809-ee53f45ee244 // indirect
 	sigs.k8s.io/controller-runtime v0.23.3 // indirect
 	sigs.k8s.io/gateway-api v1.5.0 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect

@@ -201,7 +201,7 @@ kind: ClusterRole
 metadata:
   name: redis-webhook
   labels:
-    contrib.eventing.knative.dev/release: "v1.23.0"
+    contrib.eventing.knative.dev/release: "v1.23.1"
 rules:
   # For watching logging configuration and getting certs.
   - apiGroups:
@@ -656,7 +656,7 @@ metadata:
   name: redis-controller-manager
   namespace: knative-sources
   labels:
-    contrib.eventing.knative.dev/release: "v1.23.0"
+    contrib.eventing.knative.dev/release: "v1.23.1"
     control-plane: redis-controller-manager
 spec:
   selector:
@@ -669,7 +669,7 @@ spec:
     spec:
       serviceAccountName: redis-controller-manager
       containers:
-        - image: gcr.io/knative-releases/knative.dev/eventing-redis/cmd/source/controller@sha256:2c8f144b5f8c9bd1762aa9576092ed151b971e2575b870160aaca880a0f53e06
+        - image: gcr.io/knative-releases/knative.dev/eventing-redis/cmd/source/controller@sha256:2e071e4a37b57d56faf3ccd282e93b3479e66834bee2e6a9860fd658d9cc6a48
           name: manager
           env:
             - name: SYSTEM_NAMESPACE
@@ -685,7 +685,7 @@ spec:
             - name: CONFIG_LEADERELECTION_NAME
               value: config-leader-election-redis
             - name: STREAMSOURCE_RA_IMAGE
-              value: gcr.io/knative-releases/knative.dev/eventing-redis/cmd/source/receive_adapter@sha256:15af6d1f9d6d1024f5ff1c6d1a5671c3760b3406d67e4c2aa78c5bcd6a1f0e1e
+              value: gcr.io/knative-releases/knative.dev/eventing-redis/cmd/source/receive_adapter@sha256:005b1ba02894847fa3260c547a35bbd3119ebc12dcb697f986c89ca6137d2b75
             - name: CONFIG_REDIS_NUMCONSUMERS
               value: config-redis
             - name: SECRET_TLS_TLSCERTIFICATE
@@ -713,7 +713,7 @@ metadata:
   name: config-leader-election-redis
   namespace: knative-sources
   labels:
-    contrib.eventing.knative.dev/release: "v1.23.0"
+    contrib.eventing.knative.dev/release: "v1.23.1"
 data:
   # An inactive but valid configuration follows; see example.
   resourceLock: "leases"

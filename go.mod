@@ -27,8 +27,8 @@ require (
 	knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
-	knative.dev/reconciler-test v0.0.0-20261130013414-d8d020a25128
-	knative.dev/serving v0.51.1-0.20261201061124-a3edf7b7e87a
+	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa
+	knative.dev/serving v0.51.1-0.20261201223814-418a2f78ac35
 	sigs.k8s.io/cluster-inventory-api v0.2.0
 	sigs.k8s.io/controller-tools v0.20.1
 	sigs.k8s.io/yaml v1.6.0

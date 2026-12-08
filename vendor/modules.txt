@@ -1878,7 +1878,7 @@ k8s.io/utils/trace
 ## explicit; go 1.26.0
 knative.dev/caching/pkg/apis/caching
 knative.dev/caching/pkg/apis/caching/v1alpha1
-# knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927
+# knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba
 ## explicit; go 1.26.0
 knative.dev/eventing/cmd/heartbeats
 knative.dev/eventing/pkg/apis

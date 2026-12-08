@@ -24,7 +24,7 @@ require (
 	k8s.io/client-go v0.36.7
 	k8s.io/code-generator v0.36.7
 	knative.dev/caching v0.0.0-20261130011014-415c3cf38356
-	knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927
+	knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
 	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa

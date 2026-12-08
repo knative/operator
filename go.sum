@@ -1844,8 +1844,8 @@ k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2 h1:AZYQSJemyQB5eRxqcPky+/7EdBj0x
 k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2/go.mod h1:xDxuJ0whA3d0I4mf/C4ppKHxXynQ+fxnkmQH0vTHnuk=
 knative.dev/caching v0.0.0-20261130011014-415c3cf38356 h1:OTy7Vjx8Y9A5fDiP620YFVs8LiKdMa2nTvbOpEjL+Pw=
 knative.dev/caching v0.0.0-20261130011014-415c3cf38356/go.mod h1:FoCRZon/jVvKv+MT1/vfg8w7yvwf1PRMuGzV1yu6umo=
-knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927 h1:V/iJv99q+8fe/LbldDHGtj48ONh8z3f/SysVFr3gPSk=
-knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927/go.mod h1:nAUuZJ/VbF2ZBl3YrpLQg/yDya7R2dWUzFtNSXszobg=
+knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba h1:pmVWgZ2hqLajeNbAdg+Rj8BYUe0yvpECaCvh43BUOd0=
+knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba/go.mod h1:DQV89KumXB0ageM91DPAN8UVdManG6zzlW1UMUa95kM=
 knative.dev/hack v0.0.0-20261126142104-562bef61fc20 h1:55aJzNKyWEyc2wDlL2Ztg6rQDLXvjdKPEwRSo0dHZec=
 knative.dev/hack v0.0.0-20261126142104-562bef61fc20/go.mod h1:L5RzHgbvam0u8QFHfzCX6MKxu/a/gIGEdaRBqNiVbl0=
 knative.dev/networking v0.0.0-20261127131809-ee53f45ee244 h1:pdcefvDJgBeNBpdqF6ZZGmMFCKNc/3u1z5TmNC7rOso=

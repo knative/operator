@@ -22,12 +22,12 @@ require (
 	k8s.io/apimachinery v0.35.7
 	k8s.io/client-go v0.35.7
 	k8s.io/code-generator v0.35.7
-	knative.dev/caching v0.0.0-20260727161800-0edbf88bc267
-	knative.dev/eventing v0.50.1
+	knative.dev/caching v0.0.0-20261129232317-4700cbe56fe5
+	knative.dev/eventing v0.50.2
 	knative.dev/hack v0.0.0-20261120143359-8705cd5af80b
-	knative.dev/pkg v0.0.0-20261129230913-98159d534557
-	knative.dev/reconciler-test v0.0.0-20260727164000-4a4407a5fe88
-	knative.dev/serving v0.50.0
+	knative.dev/pkg v0.0.0-20261201201614-d92886e5b1b6
+	knative.dev/reconciler-test v0.0.0-20261129231313-79737a3014b8
+	knative.dev/serving v0.50.2
 	sigs.k8s.io/cluster-inventory-api v0.1.3
 	sigs.k8s.io/controller-tools v0.20.1
 	sigs.k8s.io/yaml v1.6.0

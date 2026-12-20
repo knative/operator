@@ -20,7 +20,7 @@ metadata:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/name: knative-serving
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
 
 ---
 # Copyright 2020 The Knative Authors
@@ -45,7 +45,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 data:
   envoy-bootstrap.yaml: |
@@ -136,7 +136,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 data:
   _example: |
@@ -293,7 +293,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 ---
 apiVersion: rbac.authorization.k8s.io/v1
@@ -303,7 +303,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 rules:
   - apiGroups: [""]
@@ -335,7 +335,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -369,7 +369,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   strategy:
@@ -391,7 +391,7 @@ spec:
         app: net-kourier-controller
     spec:
       containers:
-        - image: gcr.io/knative-releases/knative.dev/net-kourier/cmd/kourier@sha256:98f5e7213a2bb1b2b50a06fba37d895c148d1f22af33199a2faf9b7b31b86cad
+        - image: gcr.io/knative-releases/knative.dev/net-kourier/cmd/kourier@sha256:4bce1338ac16c92048dcd128d54b4eb60b3ec6ee0c8f36c0e642b30eea67f684
           name: controller
           env:
             # CERTS_SECRET_NAMESPACE and CERTS_SECRET_NAME can also be configured from a ConfigMap.
@@ -461,7 +461,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   ports:
@@ -500,7 +500,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   strategy:
@@ -621,7 +621,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   ports:
@@ -645,7 +645,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   ports:
@@ -669,7 +669,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   minReplicas: 1
@@ -695,7 +695,7 @@ metadata:
   labels:
     networking.knative.dev/ingress-provider: kourier
     app.kubernetes.io/component: net-kourier
-    app.kubernetes.io/version: "1.23.1"
+    app.kubernetes.io/version: "1.23.2"
     app.kubernetes.io/name: knative-serving
 spec:
   minAvailable: 80%

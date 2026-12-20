@@ -464,7 +464,7 @@ spec:
       containers:
         - name: controller
           terminationMessagePolicy: FallbackToLogsOnError
-          image: gcr.io/knative-releases/knative.dev/eventing-ceph/cmd/controller@sha256:86fe7543f5d6ab46905cd3f738379ab601b81ac42370e467a67e98a4d78c383b
+          image: gcr.io/knative-releases/knative.dev/eventing-ceph/cmd/controller@sha256:140e4d5c30b148feed86ec6e54143289b2f3fbf4298c0c41c18f69c7a6b3df8f
           resources:
             requests:
               cpu: 100m
@@ -481,7 +481,7 @@ spec:
             - name: METRICS_DOMAIN
               value: knative.dev/sources
             - name: CEPH_SOURCE_RA_IMAGE
-              value: gcr.io/knative-releases/knative.dev/eventing-ceph/cmd/receive_adapter@sha256:2ebc2c6fb0a54e30ae29c3334a915f37a28f1b1ab066acabcb53ac8d8fcdaecd
+              value: gcr.io/knative-releases/knative.dev/eventing-ceph/cmd/receive_adapter@sha256:b84729730f5ffc30f4cc82ee82b250cffab2c750c6aeea052be40202c9edab69
             - name: POD_NAME
               valueFrom:
                 fieldRef:
@@ -620,7 +620,7 @@ spec:
       containers:
         - name: cephsource-webhook
           terminationMessagePolicy: FallbackToLogsOnError
-          image: gcr.io/knative-releases/knative.dev/eventing-ceph/cmd/webhook@sha256:3721e7a7335a3e06a859a369f44033150032f7dd540866afccc1eedc5778ed53
+          image: gcr.io/knative-releases/knative.dev/eventing-ceph/cmd/webhook@sha256:34ebbfacb64fe4aa0330a12f4eca8eaf9eedec35b03ed1df9a0d68f317a5a476
           env:
             - name: SYSTEM_NAMESPACE
               valueFrom:

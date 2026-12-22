@@ -23,12 +23,12 @@ require (
 	k8s.io/apimachinery v0.36.8
 	k8s.io/client-go v0.36.8
 	k8s.io/code-generator v0.36.8
-	knative.dev/caching v0.0.0-20261130011014-415c3cf38356
-	knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda
+	knative.dev/caching v0.0.0-20261221011506-1b2d05c42ad2
+	knative.dev/eventing v0.51.1-0.20261221180207-9584c92b531d
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/pkg v0.0.0-20261220170905-5c420018d910
-	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa
-	knative.dev/serving v0.51.1-0.20261219013803-046c47ca9655
+	knative.dev/reconciler-test v0.0.0-20261221013811-d82e147f61b3
+	knative.dev/serving v0.51.1-0.20261221135017-603bfcc03e54
 	sigs.k8s.io/cluster-inventory-api v0.2.0
 	sigs.k8s.io/controller-tools v0.20.1
 	sigs.k8s.io/yaml v1.6.0
@@ -213,7 +213,7 @@ require (
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260319004828-5883c5ee87b9 // indirect
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2 // indirect
-	knative.dev/networking v0.0.0-20261127131809-ee53f45ee244 // indirect
+	knative.dev/networking v0.0.0-20261130011615-7a61f29f5033 // indirect
 	sigs.k8s.io/controller-runtime v0.23.3 // indirect
 	sigs.k8s.io/gateway-api v1.5.0 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect

@@ -3,6 +3,24 @@ entries:
   knative-operator:
   - name: "knative-operator"
     apiVersion: v2
+    version: "v1.24.3"
+    appVersion: "1.24.3"
+    description: "Helm chart for deploying Knative Operator"
+    created: "2026-12-22T10:11:47Z"
+    urls:
+    - "https://github.com/knative/operator/releases/download/knative-v1.24.3/knative-operator-v1.24.3.tgz"
+    digest: "6bc4f01af4b0f17c1f404b3859a4c90879e24eeb8d1063eb06c66d042620d95a"
+  - name: "knative-operator"
+    apiVersion: v2
+    version: "v1.23.3"
+    appVersion: "1.23.3"
+    description: "Helm chart for deploying Knative Operator"
+    created: "2026-12-22T10:06:14Z"
+    urls:
+    - "https://github.com/knative/operator/releases/download/knative-v1.23.3/knative-operator-v1.23.3.tgz"
+    digest: "c0c528904d6df93282b093da453569edc90d0878b4379c9c75043f30d97d434c"
+  - name: "knative-operator"
+    apiVersion: v2
     version: "v1.24.2"
     appVersion: "1.24.2"
     description: "Helm chart for deploying Knative Operator"

@@ -172,6 +172,33 @@ rules:
       - customresourcedefinitions
     verbs:
       - '*'
+  # The Operator needs 'get' to confirm these resources are gone even if
+  # a previous uninstall attempt removed Serving's ClusterRoles.
+  - apiGroups:
+      - admissionregistration.k8s.io
+    resources:
+      - validatingwebhookconfigurations
+    resourceNames:
+      - config.webhook.serving.knative.dev
+      - validation.webhook.serving.knative.dev
+    verbs:
+      - get
+  - apiGroups:
+      - admissionregistration.k8s.io
+    resources:
+      - mutatingwebhookconfigurations
+    resourceNames:
+      - webhook.serving.knative.dev
+    verbs:
+      - get
+  - apiGroups:
+      - networking.internal.knative.dev
+    resources:
+      - certificates
+    resourceNames:
+      - routing-serving-certs
+    verbs:
+      - get
   # Old resources that need cleaning up that are not in the knative-serving
   # namespace.
   - apiGroups:
